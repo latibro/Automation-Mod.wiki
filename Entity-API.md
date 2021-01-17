@@ -1,4 +1,7 @@
-API to access entities
+API to access entities ([_Entity_](Entity)).
+
+The _Entity API_ may be obtained using the [_Interface Box API_](Interface Box API).
+
 **Usage**
 
 ```lua
