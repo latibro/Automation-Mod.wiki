@@ -1,4 +1,4 @@
-The Entity instance will usually be obtained using [**EntityAPI**](https://github.com/latibro/automation-mod/wiki/EntityAPI) 
+The Entity instance will usually be obtained using [**EntityAPI**](EntityAPI) 
 
 # Lua functions
 
