@@ -1,3 +1,5 @@
+The Entity instance will usually be obtained using [**EntityAPI**](https://github.com/latibro/automation-mod/wiki/EntityAPI) 
+
 # Lua functions
 
 ## getUUID
