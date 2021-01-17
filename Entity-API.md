@@ -12,7 +12,7 @@ local entityAPI = interfaceBox.getAPI("entity")
 
 ## getAllLoaded
 
-`function getAllLoaded() : array<entity : userdata<Entity]>>`
+`function getAllLoaded() : array<entity : userdata<Entity>>`
 
 Returnes all currently loaded entities. 
 
