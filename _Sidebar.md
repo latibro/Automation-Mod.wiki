@@ -11,9 +11,12 @@
 
 ## Core API's
 
-*   Interface Box API
+*   [Interface Box API](interface-box-api)
+*   [Server API](server-api)
+*   [World API](world-api)
+*   [Position API](position-api)
 *   [Entity API](Entity-API)
-    *   [Entity](Entity)
+*   [Entity Collection API](entity-collection-api)
 
 ## Integration API's
 
