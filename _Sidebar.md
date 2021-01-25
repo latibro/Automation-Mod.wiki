@@ -20,4 +20,5 @@
 
 ## Integration API's
 
+*   [Minecraft API](minecraft-api)
 *   [Immersive Railroading API](Immersive-Railroading-API)
