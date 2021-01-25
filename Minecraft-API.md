@@ -1,2 +1,3 @@
-ControlableEntityAPI
-* navigateTo(x : number, y : number, z : number) : boolean
+## ControlableEntityAPI
+
+*   navigateTo(x : number, y : number, z : number) : boolean
