@@ -1,1 +1,1 @@
-*   getAllLoadedEntities() : array\<EntityAPI>
+*   getAllLoadedEntities() : EntityCollectionAPI
