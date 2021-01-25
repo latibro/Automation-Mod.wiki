@@ -16,8 +16,12 @@ function() : string
 
 ## getPosition
 
-function() : userdata\<PositionAPI>
+function() : PositionAPI
 
 ## getFacing
 
 function() : string
+
+asAPI
+
+asAPI(name : string) : EntityAPI
