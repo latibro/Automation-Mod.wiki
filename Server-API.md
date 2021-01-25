@@ -1,1 +1,1 @@
-ServerAPI
+*   getAllLoadedEntities() : array\<EntityAPI>
