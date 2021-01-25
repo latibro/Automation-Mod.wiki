@@ -33,21 +33,3 @@ local interfaceBox = component.interface_box
 ```
 
 The Interface Box may be connected by placing it directly next to a computer, or connected though cables
-
-# Lua functions
-
-## listAPI - Get list of API's
-
-function() : array\<name : string>
-
-```lua
-local apis = interfaceBox.listAPI()
-```
-
-## getAPI - Get an instance of an API
-
-function(name : string) : userdata\<API>
-
-```lua
-local entityAPI = interfaceBox.getAPI("entity")
-```
